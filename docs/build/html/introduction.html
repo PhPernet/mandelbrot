@@ -1,0 +1,175 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="./">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>mandelbrot &mdash; mandelbrot 1.0.0 documentation</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=e59714d7" />
+
+  
+      <script src="_static/jquery.js?v=5d32c60e"></script>
+      <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="_static/documentation_options.js?v=8d563738"></script>
+      <script src="_static/doctools.js?v=9bcbadda"></script>
+      <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="mandelbrot package" href="mandelbrot.html" />
+    <link rel="prev" title="mandelbrot documentation" href="index.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="index.html" class="icon icon-home">
+            mandelbrot
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">Contents:</span></p>
+<ul class="current">
+<li class="toctree-l1 current"><a class="current reference internal" href="#">mandelbrot</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#features">Features</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#installation">Installation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#usage">Usage</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#mandelbrot-set">Mandelbrot Set</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#julia-set">Julia Set</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#license">License</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="mandelbrot.html">mandelbrot package</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="index.html">mandelbrot</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">mandelbrot</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="_sources/introduction.md.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="mandelbrot">
+<h1>mandelbrot<a class="headerlink" href="#mandelbrot" title="Link to this heading"></a></h1>
+<p>A Python package for generating binary images of the Mandelbrot and Julia sets, with a command-line interface (CLI) for easy usage.</p>
+<section id="features">
+<h2>Features<a class="headerlink" href="#features" title="Link to this heading"></a></h2>
+<ul class="simple">
+<li><p>Generate Mandelbrot and Julia set images.</p></li>
+<li><p>Specify custom regions, resolutions, and iteration limits.</p></li>
+<li><p>Save images as PNG files.</p></li>
+<li><p>Simple CLI for quick usage.</p></li>
+</ul>
+</section>
+<section id="installation">
+<h2>Installation<a class="headerlink" href="#installation" title="Link to this heading"></a></h2>
+<p>Install the package using <code class="docutils literal notranslate"><span class="pre">pip</span></code>:</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>pip<span class="w"> </span>install<span class="w"> </span>.
+</pre></div>
+</div>
+</section>
+<section id="usage">
+<h2>Usage<a class="headerlink" href="#usage" title="Link to this heading"></a></h2>
+<section id="mandelbrot-set">
+<h3>Mandelbrot Set<a class="headerlink" href="#mandelbrot-set" title="Link to this heading"></a></h3>
+<p>Generate a default Mandelbrot image:</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>MandelbrotPlot<span class="w"> </span>-o<span class="w"> </span>mandelbrot.png
+</pre></div>
+</div>
+<p>Specify a detailed region, pixel size, and iteration limit:</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>MandelbrotPlot<span class="w"> </span>--zmin<span class="o">=</span>-0.7440+0.1305j<span class="w"> </span><span class="se">\</span>
+<span class="w">    </span>--zmax<span class="o">=</span>-0.7425+0.1320j<span class="w"> </span><span class="se">\</span>
+<span class="w">    </span>--pixel_size<span class="o">=</span>5e-7<span class="w"> </span><span class="se">\</span>
+<span class="w">    </span>--max-iter<span class="o">=</span><span class="m">50</span><span class="w"> </span><span class="se">\</span>
+<span class="w">    </span>-o<span class="w"> </span><span class="s2">&quot;Mandelbrot_tentacle_lowiter.png&quot;</span>
+</pre></div>
+</div>
+</section>
+<section id="julia-set">
+<h3>Julia Set<a class="headerlink" href="#julia-set" title="Link to this heading"></a></h3>
+<p>Generate a default Julia image:</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>JuliaPlot<span class="w"> </span>-o<span class="w"> </span>julia.png
+</pre></div>
+</div>
+<p>Specify the Julia parameter, region, pixel size, and iteration limit:</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>JuliaPlot<span class="w"> </span>--c<span class="o">=</span>-0.8+0.156j<span class="w"> </span><span class="se">\</span>
+<span class="w">    </span>--zmin<span class="o">=</span>-2-1j<span class="w"> </span><span class="se">\</span>
+<span class="w">    </span>--zmax<span class="o">=</span><span class="m">2</span>+1j<span class="w"> </span><span class="se">\</span>
+<span class="w">    </span>--pixel_size<span class="o">=</span>1e-4<span class="w"> </span><span class="se">\</span>
+<span class="w">    </span>--max-iter<span class="o">=</span><span class="m">100</span><span class="w"> </span><span class="se">\</span>
+<span class="w">    </span>-o<span class="w"> </span><span class="s2">&quot;Julia_example.png&quot;</span>
+</pre></div>
+</div>
+</section>
+</section>
+<section id="license">
+<h2>License<a class="headerlink" href="#license" title="Link to this heading"></a></h2>
+<p>This project is licensed under the MIT License. See the <a class="reference download internal" download="" href="_downloads/16e66d320f6335cc82caaeebd16c1334/LICENSE"><span class="xref download myst">LICENSE</span></a> file for details.</p>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="index.html" class="btn btn-neutral float-left" title="mandelbrot documentation" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="mandelbrot.html" class="btn btn-neutral float-right" title="mandelbrot package" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2025, Philippe Pernet.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>
